@@ -46,7 +46,9 @@ The same engines run in dev (docker-compose) and prod (Kamal accessories) — no
 - Tests are required for every behavioral change (Constitution Principle II); geo services are stubbed
   with recorded fixtures so tests stay deterministic.
 
-For full technical context, project structure, and commands, read the plan and quickstart.
+For architecture, project structure, configuration, endpoints, and known gotchas, read
+[`.specify/memory/plan.md`](.specify/memory/plan.md). No feature is active, so there is no
+per-feature plan or quickstart to read. Dev and test commands are in the section below.
 <!-- SPECKIT END -->
 
 <!-- HAND-MAINTAINED — speckit does not regenerate below this line -->
